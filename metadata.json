@@ -1,0 +1,6 @@
+{
+  "name": "Bhoomi – Land Rental Application",
+  "description": "Find the perfect agricultural or commercial land for rent across India. Simple, secure, and trusted.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
